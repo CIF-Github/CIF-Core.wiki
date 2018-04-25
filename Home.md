@@ -6,3 +6,9 @@ Windows:
 * [Win32 Release](http://159.65.123.174/cifcore-0.12.2-win32.zip)
 * [Win64 Debug](http://159.65.123.174/cifcore-0.12.2-win64-debug.zip)
 * [Win64 Release](http://159.65.123.174/cifcore-0.12.2-win64.zip)
+
+Linux:
+* [Linux32 Debug](http://159.65.123.174/cifcore-0.12.2-linux32-debug.tar.gz)
+* [Linux32 Release](http://159.65.123.174/cifcore-0.12.2-linux32.tar.gz)
+* [Linux64 Debug](http://159.65.123.174/cifcore-0.12.2-linux64-debug.tar.gz)
+* [Linux64 Release](http://159.65.123.174/cifcore-0.12.2-linux64.tar.gz)
