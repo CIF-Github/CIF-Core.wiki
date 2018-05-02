@@ -1,6 +1,6 @@
 Welcome to the cif-core wiki!
 
-# Release v0.12.2.3 CIF ALPHA
+# Release v0.12.2.3 CIF
 Windows: 
 * [Win32 Debug](http://159.65.123.174/cifcore-0.12.2-win32-debug.zip)
 * [Win32 Release](http://159.65.123.174/cifcore-0.12.2-win32.zip)
