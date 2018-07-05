@@ -14,4 +14,4 @@ Linux:
 * [Linux64 Release](https://github.com/CIF-Github/CIF-Core/releases/download/untagged-495f394f8517cb6b3558/cifcore-0.12.2-linux64.tar.gz)
 
 Mac:
-* [OSX Release](http://159.65.123.174/CIF-Qt.dmg)
+* [OSX Release](https://mega.nz/#!evAyQYBA!zQsftiGVcinqtdn2tEuxbi7Yur9n1qjgyLt1-X-ZJ1M)
